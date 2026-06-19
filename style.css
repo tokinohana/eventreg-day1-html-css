@@ -1,0 +1,25 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  /* TODO: make body use flexbox to center .page-container horizontally and vertically
+     Hint: display: flex, justify-content: center, align-items: center */
+}
+
+.page-container {
+  /* TODO: add padding (e.g. 2rem), max-width (e.g. 600px), and width: 100%
+     Hint: also use flexbox column layout with gap to space out children */
+}
+
+/* TODO: style the h1 — pick a font-size, color, and margin-bottom */
+
+/* TODO: style the p — pick a font-size, color, line-height, and margin-bottom */
+
+/* TODO: style the button — padding, background-color, color, border-radius, cursor: pointer
+   Bonus: add a :hover state that darkens the background */

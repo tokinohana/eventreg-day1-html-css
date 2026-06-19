@@ -1,0 +1,39 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  /* TODO: same flexbox centering as style.css */
+}
+
+.page-container {
+  /* TODO: same container styles as style.css */
+}
+
+/* TODO: style the h1 */
+
+form {
+  /* TODO: use flexbox column with gap to space out form children */
+}
+
+label {
+  /* TODO: font-size, font-weight, margin-bottom */
+}
+
+input {
+  /* TODO: padding, border, border-radius, font-size
+     Hint: try border: 1px solid #ccc and border-radius: 6px */
+}
+
+/* TODO: style the submit button — same approach as the Home page button
+   Bonus: add a :hover state */
+
+#error-message {
+  color: red;
+  /* TODO: add margin-top for spacing */
+}
